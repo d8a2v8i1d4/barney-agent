@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "total_score": 60,
+  "vix": 23.81,
+  "yield_10y": 4.94,
+  "yield_2y": 4.69,
+  "dxy": 104.01,
+  "usd_twd": 33.0,
+  "etf_scores": {
+    "SMH": 75,
+    "SOXX": 75,
+    "LQQ.PA": 75,
+    "CNDX.L": 65,
+    "IWMO.L": 65,
+    "VWRA.L": 55,
+    "AVGS.L": 55
+  },
+  "stock_scores": {
+    "NVDA": 75,
+    "TSM": 75,
+    "2454.TW": 75,
+    "00631L.TW": 75,
+    "META": 60,
+    "MSFT": 55,
+    "AMZN": 55
+  },
+  "upcoming_earnings": {},
+  "recommendation": "🟡 中性偏多｜核心：已完成，不動｜衛星：[買點觸發] SMH $500（限價 $430）+ SOXX $500（限價 $132）｜進攻：暫不動（第 2 階：VIX 23.81（需 ≥32，差 8.19）｜QQQ 回檔 14.31%（需 ≥25%，差 10.69%））",
+  "portfolio_progress": 0.7704,
+  "deployed_usd": 19261.12,
+  "market_value_usd": 17648.99,
+  "unrealized_pnl_usd": -1612.13,
+  "unrealized_return": -0.0837,
+  "cost_usd": 19261.12,
+  "fee_usd": 0.0,
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "目前同步",
+  "agg_ladder": {
+    "done": false,
+    "level": 2,
+    "amount": 1173.75,
+    "triggered": false,
+    "reason": "VIX 23.81（需 ≥32，差 8.19）｜QQQ 回檔 14.31%（需 ≥25%，差 10.69%）"
+  },
+  "agg_benchmark_drawdown": 14.31,
+  "signal_change": "📌 連續 3 天市場無明顯訊號變化，維持原計畫（環境分數 60 → 60，週末無新交易日）",
+  "data_fetch_failures": ["TSM RSI"]
+}
