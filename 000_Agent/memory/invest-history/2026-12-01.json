@@ -1,46 +1,51 @@
 {
   "date": "2026-12-01",
   "total_score": 60,
-  "vix": 21.96,
-  "yield_10y": 4.925,
-  "yield_2y": 4.733,
-  "dxy": 104.29,
-  "usd_twd": 32.89,
+  "vix": 21.389999389648438,
+  "yield_10y": 4.922999858856201,
+  "yield_2y": 4.832,
+  "dxy": 104.16000366210938,
+  "usd_twd": 32.9109992980957,
   "etf_scores": {
     "SMH": 75,
     "SOXX": 75,
-    "LQQ.PA": 75,
     "IWMO.L": 65,
+    "LQQ.PA": 65,
     "VWRA.L": 55,
     "CNDX.L": 55,
     "AVGS.L": 55
   },
   "stock_scores": {
     "NVDA": 75,
-    "TSM": 75,
-    "2454.TW": 70,
     "00631L.TW": 75,
+    "TSM": 65,
     "META": 60,
+    "2454.TW": 60,
     "MSFT": 55,
     "AMZN": 50
   },
   "upcoming_earnings": {},
-  "recommendation": "🟡 中性偏多｜核心：已完成，不動｜衛星：[買點觸發] SMH $500（限價 $440）+ SOXX $500（限價 $134）｜進攻：暫不動（第 2 階：VIX 21.96（需 ≥32，差 10.04）｜QQQ 回檔 13.7%（需 ≥25%，差 11.3%））",
-  "portfolio_progress": 0.7704,
+  "recommendation": "🟡 中性偏多｜核心：維持月 DCA $2,300｜衛星：觀望，只挑分數>70 加 $500｜建議標的：SMH（分數 75）｜進攻：暫不動（等第 2 階：VIX 21.4（需 ≥32，差 10.6）｜QQQ 回檔 13.4%（需 ≥25%，差 11.6%））",
+  "portfolio_progress": 0.7704447999999999,
   "deployed_usd": 19261.12,
-  "market_value_usd": 17959.06,
-  "unrealized_pnl_usd": -1302.06,
-  "unrealized_return": -0.0676,
+  "market_value_usd": 18039.858848596094,
+  "unrealized_pnl_usd": -1221.2611514039054,
+  "unrealized_return": -0.06340551075970169,
+  "cost_usd": 19261.12,
+  "fee_usd": 0.0,
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "目前同步",
   "agg_ladder": {
     "done": false,
     "level": 2,
     "amount": 1173.75,
     "triggered": false,
-    "reason": "VIX 21.96（需 ≥32，差 10.04）｜QQQ 回檔 13.7%（需 ≥25%，差 11.3%）"
+    "reason": "VIX 21.4（需 ≥32，差 10.6）｜QQQ 回檔 13.4%（需 ≥25%，差 11.6%）"
   },
-  "agg_benchmark_drawdown": 13.72,
-  "signal_change": "環境分數：60 → 60（±0），無閾值跨越；VIX 回落 -7.8% 至 21.96，仍在 18–25 警戒帶",
-  "data_fetch_failures": [
-    "LQQ.PA Finnhub 報價異常（€1,470.20），改採 stockinvest/justETF/IG 一致的 €8.20"
-  ]
+  "agg_benchmark_drawdown": 13.362553870561534,
+  "signal_change": "環境分數：60 → 60（+0），與昨日類似",
+  "data_fetch_failures": []
 }
