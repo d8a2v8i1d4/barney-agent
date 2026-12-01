@@ -35,3 +35,4 @@
 2026-11-27 執行完成（Muse 側），情況=A，新增 7 筆（Amex Offer 大韓航空／Marriott Bonvoy／Etihad／阿拉斯加夏威夷／Hilton／Chase UR→Virgin 40%／Rakuten 黑五），過濾約 40 筆，草稿=已建立（Gmail draft id r-6961832499657391781）
 2026-11-28 執行完成（Muse 側），情況=A，新增 6 筆（Amex MR→Virgin 30% 強推／Atmos Summit 100k 結束／Amex Offer Amazon 1,200 MR／Hyatt $300→$75／日航商務艙放票／Garuda 買分 50% off），過濾約 40 筆，草稿=已建立（Gmail draft id r-4041783542317627368）
 2026-11-30 執行完成（Muse 側），情況=A，新增 7 筆（Royal Air Maroc $349 Sapphire／IHG Diamond 10 晚快升／萬豪軟著陸續行／AF/KLM $1,500→$150／LHW $700→15k MR／國泰夥伴票 2027/01/05 漲價／Rove→JAL 55% 今天截止），過濾約 45 筆，草稿=已建立（Gmail draft id r-3295583398558376393）；註：11/29 無執行紀錄，執行中服務重啟清空 /tmp 一次，歷史 JSON 重建後已推送
+2026-12-01 執行完成（Muse 側），情況=A，新增 7 筆（RJ 飯店配對窗口提前結束［更新］／越南航空 Lotusmiles 飯店配對 $199／英航 Avios 買分 30% off／Rakuten 申辦 Strata Premier 另拿 $150／華航指定會員升等之旅／Amex Offer Ponant 20%／Amex Graphite 新商務卡 $2,000），過濾約 45 筆，草稿=已建立（Gmail draft id r3707422596752833349）
