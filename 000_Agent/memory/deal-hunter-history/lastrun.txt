@@ -37,3 +37,4 @@
 2026-11-30 執行完成（Muse 側），情況=A，新增 7 筆（Royal Air Maroc $349 Sapphire／IHG Diamond 10 晚快升／萬豪軟著陸續行／AF/KLM $1,500→$150／LHW $700→15k MR／國泰夥伴票 2027/01/05 漲價／Rove→JAL 55% 今天截止），過濾約 45 筆，草稿=已建立（Gmail draft id r-3295583398558376393）；註：11/29 無執行紀錄，執行中服務重啟清空 /tmp 一次，歷史 JSON 重建後已推送
 2026-12-01 執行完成（Muse 側），情況=A，新增 7 筆（RJ 飯店配對窗口提前結束［更新］／越南航空 Lotusmiles 飯店配對 $199／英航 Avios 買分 30% off／Rakuten 申辦 Strata Premier 另拿 $150／華航指定會員升等之旅／Amex Offer Ponant 20%／Amex Graphite 新商務卡 $2,000），過濾約 45 筆，草稿=已建立（Gmail draft id r3707422596752833349）
 2026-12-03 執行完成（Muse 側），情況=A，新增 1 筆（CSP 轉 Hyatt 改 4:3 規則變動警示），過濾約 45 筆，草稿=已建立（Gmail draft id r8719813838693818150）
+2026-12-04 執行完成（Muse 側），情況=A，新增 7 筆（Amex Offers 新一波 6 筆：Auberge $750→$150 今天到期／Hertz $350→$75／Millennium $350→$125／Marriott 定向 $450→$200／JW Marriott $800→$160／Fontainebleau $650→$150；TPE–HKG 商務艙 12,500 Avios），過濾約 45 筆，草稿=已建立（Gmail draft id r-1053633033121671450）
