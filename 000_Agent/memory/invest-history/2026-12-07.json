@@ -1,1 +1,51 @@
-{"agg_benchmark_drawdown":13.8549,"agg_ladder":{"amount":1173.75,"done":false,"level":2,"reason":"VIX 21.67（需 ≥32，差 10.33）｜QQQ 回檔 13.85%（需 ≥25%，差 11.15%）","triggered":false},"avg_fx_cost":null,"cost_twd":null,"cost_usd":19261.12,"data_fetch_failures":[],"data_notes":["週一台北早晨美股尚未開盤，全部價格沿用 2026-12-04（週五）收盤價，與昨日相同","LQQ.PA Finnhub 即時價 1470.2 EUR 明顯異常，改用 stockanalysis.com 12/4 收盤價 €8.24","00631L Finnhub 52W 高點 542 為分割未還原失真，改用近期高點約 41.79 元估算回檔","NVDA / TSM / MSFT / META / AMZN / SOXX / AVGS.L / VWRA.L / CNDX.L / IWMO.L 之 RSI 為估算值；LQQ.PA 分數以 QQQ 為代理估算","USD/TWD 33.01（12/6）；EUR/USD 1.0827","本週關鍵事件：FOMC 12/8-9（決議 12/9 14:00 ET，預期升息 25bp 至 4.00-4.25%）、CPI 12/10 08:30 ET、AVGO 財報 12/9 盤後；觀察清單個股本週無財報"],"date":"2026-12-07","deployed_usd":19261.12,"dxy":104.62,"etf_scores":{"AVGS.L":50,"CNDX.L":55,"IWMO.L":60,"LQQ.PA":55,"SMH":75,"SOXX":75,"VWRA.L":50},"fee_usd":0.0,"market_value_usd":18032.31,"portfolio_progress":0.7704448,"progress_note":"理論時程已屆（已過 202 天，180 天基準 112.2%），剩餘 $5,738.88 轉為機會性彈藥；未觸發進度調節","recommendation":"🟡 中性偏多｜📌 連續 5 天維持 60 分｜核心：已完成，不動｜衛星：維持 12/3 限價單待成交（SMH $500 @ $430，現價 $440.79；SOXX $500 @ $132，現價 $137.60），今日不新增部署｜進攻：暫不動（第 2 階：VIX 21.67（需 ≥32，差 10.33）｜QQQ 回檔 13.85%（需 ≥25%，差 11.15%））｜今日總建議部署 $0","signal_change":"環境分數：60 → 60（+0），連續 5 天維持 60 分；全部價格與昨日相同（週末休市，沿用 12/4 收盤價）；MSFT 75→65、META 65→60、AMZN 55→50、CNDX.L 50→55、00631L.TW 70→75 為評分框架一致化微調，不影響決策","stock_scores":{"00631L.TW":75,"2454.TW":75,"AMZN":50,"META":60,"MSFT":65,"NVDA":75,"TSM":75},"total_score":60,"unrealized_pnl_twd":null,"unrealized_pnl_usd":-1228.81,"unrealized_return":-0.0638,"unrealized_return_twd":null,"upcoming_earnings":{},"usd_twd":33.01,"vix":21.67,"yield_10y":5.01,"yield_2y":4.79}
+{
+  "date": "2026-12-07",
+  "total_score": 60,
+  "vix": 21.670000076293945,
+  "yield_10y": 5.021999835968018,
+  "yield_2y": 4.832,
+  "dxy": 105.03900146484375,
+  "usd_twd": 32.98699951171875,
+  "etf_scores": {
+    "SMH": 75,
+    "SOXX": 75,
+    "IWMO.L": 65,
+    "LQQ.PA": 65,
+    "VWRA.L": 55,
+    "CNDX.L": 55,
+    "AVGS.L": 55
+  },
+  "stock_scores": {
+    "NVDA": 75,
+    "TSM": 75,
+    "MSFT": 75,
+    "2454.TW": 75,
+    "00631L.TW": 75,
+    "META": 65,
+    "AMZN": 55
+  },
+  "upcoming_earnings": {},
+  "recommendation": "🟡 中性偏多｜核心：維持月 DCA $2,300｜衛星：觀望，只挑分數>70 加 $500｜建議標的：SMH（分數 75）｜進攻：暫不動（等第 2 階：VIX 21.7（需 ≥32，差 10.3）｜QQQ 回檔 13.9%（需 ≥25%，差 11.1%））",
+  "portfolio_progress": 0.7704447999999999,
+  "deployed_usd": 19261.12,
+  "market_value_usd": 18031.427708396914,
+  "unrealized_pnl_usd": -1229.6922916030853,
+  "unrealized_return": -0.06384323920951042,
+  "cost_usd": 19261.12,
+  "fee_usd": 0.0,
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "目前同步",
+  "agg_ladder": {
+    "done": false,
+    "level": 2,
+    "amount": 1173.75,
+    "triggered": false,
+    "reason": "VIX 21.7（需 ≥32，差 10.3）｜QQQ 回檔 13.9%（需 ≥25%，差 11.1%）"
+  },
+  "agg_benchmark_drawdown": 13.854879402011965,
+  "signal_change": "環境分數：60 → 60（+0），與昨日類似",
+  "data_fetch_failures": []
+}
