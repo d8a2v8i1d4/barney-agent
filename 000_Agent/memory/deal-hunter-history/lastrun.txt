@@ -39,3 +39,4 @@
 2026-12-03 執行完成（Muse 側），情況=A，新增 1 筆（CSP 轉 Hyatt 改 4:3 規則變動警示），過濾約 45 筆，草稿=已建立（Gmail draft id r8719813838693818150）
 2026-12-04 執行完成（Muse 側），情況=A，新增 7 筆（Amex Offers 新一波 6 筆：Auberge $750→$150 今天到期／Hertz $350→$75／Millennium $350→$125／Marriott 定向 $450→$200／JW Marriott $800→$160／Fontainebleau $650→$150；TPE–HKG 商務艙 12,500 Avios），過濾約 45 筆，草稿=已建立（Gmail draft id r-1053633033121671450）
 2026-12-06 執行完成（Muse 側），情況=A，新增 9 筆（Delta 白金挑戰拿 SkyTeam Elite Plus 12/31 報名截止／[更新] Atmos Summit 100k 結束現 80k／[更新] CSP 100k 結束回落 75k／Amex MR→Marriott 35% 至 12/10／菲航付費配對 $199/$349／Amex Business Platinum 史高 300k／Mercury 美國業務證明新規／Points Talent Nimb Hotel Aspire 免房券／Chase→Virgin 40% 至 12/30），過濾約 25 筆，草稿=已建立（Gmail draft id r-4362810256438485395）；註：執行中服務重啟清空 /tmp 一次，JSON 已重建並推送
+2026-12-07 執行完成（Muse 側），情況=A，新增 4 筆（Virgin Red 75k 今天截止／Flying Blue 12 月 Promo 商務 45k／Amex Offer Minor Hotels $300→$100／Italo $250→$50），過濾約 40 筆，草稿=已建立（Gmail draft id r-1961240218795888215）
