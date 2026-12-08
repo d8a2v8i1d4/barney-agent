@@ -1,1 +1,51 @@
-{"data_fetch_failures":[],"date":"2026-12-08","dxy":104.66,"notes":"RSI 部分標的為估算值（以 12/04 公開數據按 12/07 跌幅調整）；00631L 距高點以 11 月高點 NT$29.55 計；LQQ.PA 取 stockinvest.us 12/07 收盤價 €7.85（Finnhub €1,470.20 為錯誤數據，已棄用）。","portfolio_progress":0.7704,"recommendation":"🟡 中性偏多｜核心：已完成，不動｜衛星：[買點觸發] SMH $500 @ 限價 $420 + SOXX $500 @ 限價 $130（分數皆 75）｜進攻：暫不動（VIX 23.26 差 1.74 未達 25；QQQ 回檔 15.6% 已達標）｜今日總建議部署 $1,000","stock_scores":{"00631L.TW":65,"2454.TW":75,"AMZN":50,"AVGS.L":55,"CNDX.L":65,"IWMO.L":65,"LQQ.PA":75,"META":60,"MSFT":75,"NVDA":85,"SMH":75,"SOXX":75,"TSM":75,"VWRA.L":55},"total_score":60,"twd":33.03,"vix":23.26,"yield_10y":5.01,"yield_2y":4.8}
+{
+  "date": "2026-12-08",
+  "total_score": 60,
+  "vix": 23.260000228881836,
+  "yield_10y": 5.004000186920166,
+  "yield_2y": 4.832,
+  "dxy": 104.65399932861328,
+  "usd_twd": 32.96699905395508,
+  "etf_scores": {
+    "SMH": 75,
+    "SOXX": 75,
+    "LQQ.PA": 75,
+    "CNDX.L": 65,
+    "IWMO.L": 65,
+    "VWRA.L": 55,
+    "AVGS.L": 55
+  },
+  "stock_scores": {
+    "NVDA": 75,
+    "TSM": 75,
+    "2454.TW": 75,
+    "00631L.TW": 75,
+    "MSFT": 65,
+    "META": 60,
+    "AMZN": 55
+  },
+  "upcoming_earnings": {},
+  "recommendation": "🟡 中性偏多｜核心：維持月 DCA $2,300｜衛星：觀望，只挑分數>70 加 $500｜建議標的：SMH（分數 75）｜進攻：暫不動（等第 2 階：VIX 23.3（需 ≥32，差 8.7）｜QQQ 回檔 15.2%（需 ≥25%，差 9.8%））",
+  "portfolio_progress": 0.7704447999999999,
+  "deployed_usd": 19261.12,
+  "market_value_usd": 17608.990033130645,
+  "unrealized_pnl_usd": -1652.1299668693537,
+  "unrealized_return": -0.08577538413494926,
+  "cost_usd": 19261.12,
+  "fee_usd": 0.0,
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "目前同步",
+  "agg_ladder": {
+    "done": false,
+    "level": 2,
+    "amount": 1173.75,
+    "triggered": false,
+    "reason": "VIX 23.3（需 ≥32，差 8.7）｜QQQ 回檔 15.2%（需 ≥25%，差 9.8%）"
+  },
+  "agg_benchmark_drawdown": 15.20416728900846,
+  "signal_change": "環境分數：60 → 60（+0），與昨日類似",
+  "data_fetch_failures": []
+}
