@@ -58,12 +58,12 @@
 - 其他發卡行（Capital One、Wells Fargo、US Bank、Bilt 等）：只在歷史前 10% SUB 時報
 
 ### 點數庫存
-- **Virgin Atlantic Flying Club：約 23,000 點**（台灣 Amex MR → 美國 Amex MR → 全數已轉入 Virgin）
+- **Virgin Atlantic Flying Club：約 88,596 點**（台灣 Amex MR → 美國 Amex MR → 全數已轉入 Virgin）
 - Amex MR（美國）：目前約 0，靠 Amex Green 持續累積
 - Hilton Honors：靠 Aspire 累積中
 - 關注重點：
   - **Virgin points 好兌換**（ANA 商務 / 頭等、Delta、Air France-KLM、Virgin 自家）、Virgin Flying Club 兌換表變動、Virgin 點數促銷
-  - **MR → Virgin transfer bonus**（有 23k 底，加碼時補點最划算）
+  - **MR → Virgin transfer bonus**（有 88.6k 底，加碼時補點最划算）
   - 其他 MR transfer bonus ≥ 25%
   - 未來貨幣預備：Chase UR、Citi ThankYou、Atmos points 的 transfer bonus / sweet spot，目前只做情報累積，標 📅
 
