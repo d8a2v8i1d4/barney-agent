@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-10",
+  "total_score": 60,
+  "vix": 20.73,
+  "yield_10y": 4.92,
+  "yield_2y": 4.78,
+  "dxy": 104.6,
+  "usd_twd": 33.01,
+  "etf_scores": {
+    "SMH": 75,
+    "SOXX": 75,
+    "LQQ.PA": 75,
+    "IWMO.L": 60,
+    "CNDX.L": 55,
+    "AVGS.L": 50,
+    "VWRA.L": 50
+  },
+  "stock_scores": {
+    "NVDA": 75,
+    "TSM": 75,
+    "2454.TW": 75,
+    "MSFT": 65,
+    "META": 60,
+    "AMZN": 55,
+    "00631L.TW": 50
+  },
+  "upcoming_earnings": {},
+  "recommendation": "🟡 中性偏多｜核心：已完成，不動｜衛星：SMH 加 $500（限價 $432，分數 75）｜進攻：暫不動（等第 2 階：VIX 20.73（需 ≥32，差 11.27）｜QQQ 回檔 14.3%（需 ≥25%，差 10.7%））",
+  "portfolio_progress": 0.7704,
+  "deployed_usd": 19261.12,
+  "market_value_usd": 17970.4,
+  "unrealized_pnl_usd": -1290.72,
+  "unrealized_return": -0.067,
+  "cost_usd": 19261.12,
+  "fee_usd": 0.0,
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "目前同步（180 天窗口已過，剩餘為機會性彈藥）",
+  "agg_ladder": {
+    "done": false,
+    "level": 2,
+    "amount": 1173.75,
+    "triggered": false,
+    "reason": "VIX 20.73（需 ≥32，差 11.27）｜QQQ 回檔 14.3%（需 ≥25%，差 10.7%）"
+  },
+  "agg_benchmark_drawdown": 14.31,
+  "signal_change": "環境分數連續 4 天維持 60（12/7–12/10）；VIX 21.83→20.73（-5.0%）；MSFT 分數 55→65；00631L 分數 75→50 為 52W 高分割失真修正",
+  "data_fetch_failures": []
+}
