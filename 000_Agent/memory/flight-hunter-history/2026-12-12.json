@@ -1,0 +1,86 @@
+[
+  {
+    "fingerprint": "endconfirm|QatarAvios|50pct-ended-20261211-20261212",
+    "date": "2026-12-12",
+    "title": "[結束確認] 卡達 Avios 購點最高 50% bonus 已於 12/11 23:59 GMT+3 截止（台北 12/12 04:59；AwardWallet／maxpoints／PointsCrowd 複查，無新一輪接檔）。行程 2 Qsuite ATH→DOH→TPE 約 70,000–85,000 Avios，50% 檔買足 70K 總計約 TWD 36,600–39,700 的路徑已關閉；接棒 FB 購哩 80%（至 12/21，約 TWD 48,000–55,000）與 Emirates 25%（至 12/22）。6/6–6/8 Qsuite 有位未驗證。哩程票不入帳。評分 參考。",
+    "url": "https://awardwallet.com/news/airlines/buy-qatar-avios/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": 36600,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-11"
+  },
+  {
+    "fingerprint": "update|Marriott|45pct-extended-20261214-20261212",
+    "date": "2026-12-12",
+    "title": "[更新・延長] Marriott Bonvoy 購點 45% bonus 延長／重開至 12/14 23:59 ET（原訂 12/7 截止，12/10 公布延長；AwardWallet／The Travel Signal）：買 2,000+ 點享 45%，約 0.86¢/點，年上限提高至 200,000 點。屬酒店點數，兩段行程無直接用途，剩 2 天列入倒數。評分 參考。",
+    "url": "https://awardwallet.com/hotels/marriott-bonvoy/buy-marriott-points/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-14"
+  },
+  {
+    "fingerprint": "endconfirm|IHG|100pct-ended-20261211-20261212",
+    "date": "2026-12-12",
+    "title": "[結束確認] IHG One Rewards 購點 100% bonus 已於 12/11 截止，無新一輪。屬酒店點數，不再列入倒數。評分 參考。",
+    "url": "https://www.bonuseagle.com/insights/current-transfer-bonuses-points-deals",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-11"
+  },
+  {
+    "fingerprint": "new|Frontier|150pct-ends-20261230-20261212",
+    "date": "2026-12-12",
+    "title": "[新] Frontier Miles 購點最高 150% bonus 至 12/30 23:59 ET（約 12/9 上線，補收錄；Upgraded Points／AwardWallet）：買 10,000+ 哩享 150%，約 1.08¢/哩，單次上限 50,000 哩。Frontier 無 TPE／ATH 航線，兩段行程不適用，僅購點追蹤完整性收錄。評分 參考。",
+    "url": "https://upgradedpoints.com/news/buy-frontier-miles/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-30"
+  },
+  {
+    "fingerprint": "new|Copa|100pct-ends-20261223-20261212",
+    "date": "2026-12-12",
+    "title": "[新] Copa ConnectMiles 購哩最高 100% bonus 至 12/23（The Gate 12/11 清單）：買 30,000–100,000 哩享 100%，約 1.45¢/哩。Copa 無 TPE／ATH 相關航線，不適用兩段行程。評分 參考。",
+    "url": "https://thegatewithbriancohen.com/miles-and-points-on-sale-december-11-2026/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-23"
+  },
+  {
+    "fingerprint": "endconfirm|LifeMiles|145pct-ended-20261121-day21-20261212",
+    "date": "2026-12-12",
+    "title": "[結束確認 Day 21] Avianca LifeMiles 145% 黑五閃購（11/18–11/21）結束後第 21 日仍無新一輪，標準價 3.3¢/哩。TPE–SEA J 83,220 哩買足約 TWD 86,000，不划算，等聖誕檔。Amex→LifeMiles 10% 轉點加碼至 12/16。評分 參考。",
+    "url": "https://thetravelsignal.com/now/points-sales",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-11-21"
+  },
+  {
+    "fingerprint": "endconfirm|AirEuropa-VirginAustralia|60pct-ended-40off-20261215-20261212",
+    "date": "2026-12-12",
+    "title": "[小記] Air Europa SUMA 購哩最高 60% bonus 已於 12/11 截止（maxpoints 12/11 清單）；Virgin Australia Velocity 購點最高 40% off 至 12/15。兩者皆與兩段行程無關，僅記錄。評分 參考。",
+    "url": "https://maxpoints.ai/point-sales",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-15"
+  }
+]
