@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-12",
+  "total_score": 60,
+  "vix": 23.25,
+  "yield_10y": 4.89,
+  "yield_2y": 4.73,
+  "dxy": 105.49,
+  "usd_twd": 33.06,
+  "etf_scores": {
+    "SMH": 75,
+    "SOXX": 75,
+    "LQQ.PA": 75,
+    "CNDX.L": 65,
+    "IWMO.L": 65,
+    "AVGS.L": 55,
+    "VWRA.L": 55
+  },
+  "stock_scores": {
+    "NVDA": 75,
+    "TSM": 75,
+    "2454.TW": 75,
+    "00631L.TW": 75,
+    "MSFT": 65,
+    "AMZN": 55,
+    "META": 50
+  },
+  "upcoming_earnings": {
+    "ORCL": "2026-12-14",
+    "MU": "2026-12-17"
+  },
+  "recommendation": "🟡 中性偏多｜[買點觸發] 衛星：SMH $500 @ $415 限價 + SOXX $500 @ $129 限價（分數 75 跨越 >70 門檻，週一掛單）｜核心：已完成，不動｜進攻：暫不動（第 2 階：VIX 23.25（需 ≥32，差 8.75）｜QQQ 回檔 16.0%（需 ≥25%，差 9.0%））｜今日總建議部署 $1,000（限價單）",
+  "portfolio_progress": 0.7704,
+  "deployed_usd": 19261.12,
+  "market_value_usd": 17509.87,
+  "unrealized_pnl_usd": -1751.25,
+  "unrealized_return": -0.0909,
+  "cost_usd": 19261.12,
+  "fee_usd": 0.0,
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "落後理論進度（已過 207 天，理論進度 115.0%），未觸發追加 20% 門檻",
+  "agg_ladder": {
+    "done": false,
+    "level": 2,
+    "amount": 1173.75,
+    "triggered": false,
+    "reason": "VIX 23.25（需 ≥32，差 8.75）｜QQQ 回檔 16.0%（需 ≥25%，差 9.0%）"
+  },
+  "agg_benchmark_drawdown": 16.03,
+  "signal_change": "[訊號變化] 環境分數：70 → 60（-10），VIX 25.73 → 23.25 跌出恐慌買點區；SMH/SOXX 分數維持 75，[買點觸發] 改限價等待；META 60 → 50",
+  "data_fetch_failures": [],
+  "data_notes": [
+    "週六休市，全部價格採 2026-12-11（週五）收盤",
+    "LQQ.PA Finnhub 即時價 1470.2 EUR 明顯異常，改用 stockanalysis.com 12/11 收盤價 €7.92（+0.51%）",
+    "00631L Finnhub 52W 高點 542 為分割未還原失真，距高以近期高點估算",
+    "RSI 標 ~ 者為估算；NVDA RSI 32.5 為公開來源",
+    "EUR/USD 1.084 估算 LQQ.PA 市值；百分位為估算"
+  ]
+}
