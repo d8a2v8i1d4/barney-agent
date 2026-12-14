@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "total_score": 60,
+  "vix": 23.25,
+  "yield_10y": 4.88,
+  "yield_2y": 4.74,
+  "dxy": 105.49,
+  "usd_twd": 33.1,
+  "etf_scores": {
+    "SMH": 75,
+    "SOXX": 75,
+    "LQQ.PA": 75,
+    "CNDX.L": 65,
+    "IWMO.L": 65,
+    "VWRA.L": 55,
+    "AVGS.L": 55
+  },
+  "stock_scores": {
+    "NVDA": 75,
+    "TSM": 75,
+    "2454.TW": 75,
+    "00631L.TW": 75,
+    "MSFT": 65,
+    "AMZN": 55,
+    "META": 50
+  },
+  "upcoming_earnings": {},
+  "recommendation": "🟡 中性偏多｜核心：已完成，不動｜[買點觸發] 衛星：SMH $500 @ $420 限價（分數 75）；SOXX 等回測 $130｜進攻：暫不動（第2階需 VIX ≥32，現 23.25 差 8.75；QQQ 回檔 16.0% 需 ≥25% 差 9.0pp；觸發金額 $1,173.75）",
+  "portfolio_progress": 0.7704448,
+  "deployed_usd": 19261.12,
+  "agg_ladder": {
+    "done": false,
+    "level": 2,
+    "amount": 1173.75,
+    "triggered": false,
+    "reason": "VIX 23.25（需 ≥32，差 8.75）｜QQQ 回檔 16.0%（需 ≥25%，差 9.0pp）"
+  },
+  "agg_benchmark_drawdown": 16.03,
+  "signal_change": "環境分數：60 → 60（+0），連續 3 天無明顯訊號變化（週末同一收盤）",
+  "data_fetch_failures": []
+}
