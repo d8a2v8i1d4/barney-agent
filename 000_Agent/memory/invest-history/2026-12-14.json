@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
   "total_score": 60,
-  "vix": 23.25,
-  "yield_10y": 4.88,
-  "yield_2y": 4.74,
-  "dxy": 105.49,
-  "usd_twd": 33.1,
+  "vix": 22.770000457763672,
+  "yield_10y": 4.882999897003174,
+  "yield_2y": 4.82,
+  "dxy": 105.71499633789062,
+  "usd_twd": 33.06700134277344,
   "etf_scores": {
     "SMH": 75,
     "SOXX": 75,
@@ -25,17 +25,27 @@
     "META": 50
   },
   "upcoming_earnings": {},
-  "recommendation": "🟡 中性偏多｜核心：已完成，不動｜[買點觸發] 衛星：SMH $500 @ $420 限價（分數 75）；SOXX 等回測 $130｜進攻：暫不動（第2階需 VIX ≥32，現 23.25 差 8.75；QQQ 回檔 16.0% 需 ≥25% 差 9.0pp；觸發金額 $1,173.75）",
-  "portfolio_progress": 0.7704448,
+  "recommendation": "🟡 中性偏多｜核心：維持月 DCA $2,300｜衛星：觀望，只挑分數>70 加 $500｜建議標的：SMH（分數 75）｜進攻：暫不動（等第 2 階：VIX 22.8（需 ≥32，差 9.2）｜QQQ 回檔 15.7%（需 ≥25%，差 9.3%））",
+  "portfolio_progress": 0.7704447999999999,
   "deployed_usd": 19261.12,
+  "market_value_usd": 17472.305627819063,
+  "unrealized_pnl_usd": -1788.8143721809356,
+  "unrealized_return": -0.09287177340574877,
+  "cost_usd": 19261.12,
+  "fee_usd": 0.0,
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "目前同步",
   "agg_ladder": {
     "done": false,
     "level": 2,
     "amount": 1173.75,
     "triggered": false,
-    "reason": "VIX 23.25（需 ≥32，差 8.75）｜QQQ 回檔 16.0%（需 ≥25%，差 9.0pp）"
+    "reason": "VIX 22.8（需 ≥32，差 9.2）｜QQQ 回檔 15.7%（需 ≥25%，差 9.3%）"
   },
-  "agg_benchmark_drawdown": 16.03,
-  "signal_change": "環境分數：60 → 60（+0），連續 3 天無明顯訊號變化（週末同一收盤）",
+  "agg_benchmark_drawdown": 15.67674714406381,
+  "signal_change": "環境分數：60 → 60（+0），與昨日類似",
   "data_fetch_failures": []
 }
