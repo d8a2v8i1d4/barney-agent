@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-15",
+  "total_score": 60,
+  "vix": 24.61,
+  "yield_10y": 4.86,
+  "yield_2y": 4.72,
+  "dxy": 105.91,
+  "usd_twd": 33.08,
+  "etf_scores": {
+    "SMH": 75,
+    "SOXX": 75,
+    "LQQ.PA": 75,
+    "CNDX.L": 65,
+    "IWMO.L": 65,
+    "VWRA.L": 55,
+    "AVGS.L": 55
+  },
+  "stock_scores": {
+    "NVDA": 75,
+    "TSM": 75,
+    "MSFT": 75,
+    "2454.TW": 75,
+    "META": 60,
+    "AMZN": 55,
+    "00631L.TW": 55
+  },
+  "upcoming_earnings": {},
+  "recommendation": "🟡 中性偏多｜核心：已完成，不動｜[買點觸發] 衛星：SOXX $500 限價 $128.00（分數 75，距52W高 -40.8%）｜進攻：暫不動（第2階 $1,173.75：VIX 24.61 需≥32 差7.39｜QQQ回檔17.2% 需≥25% 差7.8pp）｜今日總建議部署 $500",
+  "portfolio_progress": 0.7704448,
+  "deployed_usd": 19261.12,
+  "market_value_usd": 17308.58,
+  "unrealized_pnl_usd": -1952.54,
+  "unrealized_return": -0.1014,
+  "agg_ladder": {
+    "done": false,
+    "level": 2,
+    "amount": 1173.75,
+    "triggered": false,
+    "reason": "VIX 24.61（需 ≥32，差 7.39）｜QQQ 回檔 17.2%（需 ≥25%，差 7.8pp）"
+  },
+  "agg_benchmark_drawdown": 17.18,
+  "signal_change": "環境分數：60 → 60（持平），VIX 升至 24.61 距25只差0.39，衛星 SOXX/SMH 75分買點觸發",
+  "data_fetch_failures": []
+}
