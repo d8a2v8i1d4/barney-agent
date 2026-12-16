@@ -1,12 +1,11 @@
 {
   "date": "2026-12-16",
-  "total_score": 70,
-  "vix": 25.4,
-  "yield_10y": 4.839,
-  "yield_2y": 4.67,
-  "dxy": 105.74,
-  "twd": 33.119,
-  "usd_twd": 33.119,
+  "total_score": 60,
+  "vix": 24.229999542236328,
+  "yield_10y": 4.859000205993652,
+  "yield_2y": 4.82,
+  "dxy": 106.24099731445312,
+  "usd_twd": 33.07500076293945,
   "etf_scores": {
     "SMH": 75,
     "SOXX": 75,
@@ -17,7 +16,7 @@
     "VWRA.L": 55
   },
   "stock_scores": {
-    "NVDA": 85,
+    "NVDA": 75,
     "TSM": 75,
     "MSFT": 75,
     "2454.TW": 75,
@@ -26,24 +25,27 @@
     "AMZN": 55
   },
   "upcoming_earnings": {},
-  "event_note": "Micron 2026-12-17 美股盤後財報（非觀察清單個股，但牽動 SMH/SOXX）；12/16 美國零售銷售、12/17 ECB/BoE、12/18 BoJ 與四巫日",
-  "recommendation": "🟢 訊號偏多｜核心：已完成，不動｜衛星：[買點觸發] SMH $600（限價 $400）＋AVGS.L $400（限價 $25.50），SOXX 等 Micron 財報後 $120 附近｜進攻：暫不動（第2階：VIX 25.4（需 ≥32，差 6.6）｜QQQ 回檔 17.9%（需 ≥25%，差 7.1pp））｜今日總建議部署 $1,000",
-  "portfolio_progress": 0.7704448,
+  "recommendation": "🟡 中性偏多｜核心：維持月 DCA $2,300｜衛星：觀望，只挑分數>70 加 $500｜建議標的：SMH（分數 75）｜進攻：暫不動（等第 2 階：VIX 24.2（需 ≥32，差 7.8）｜QQQ 回檔 17.5%（需 ≥25%，差 7.5%））",
+  "portfolio_progress": 0.7704447999999999,
   "deployed_usd": 19261.12,
-  "market_value_usd": 17151.16,
-  "unrealized_pnl_usd": -2109.96,
-  "unrealized_return": -0.1095,
+  "market_value_usd": 17047.139203781127,
+  "unrealized_pnl_usd": -2213.9807962188715,
+  "unrealized_return": -0.11494558967593119,
   "cost_usd": 19261.12,
   "fee_usd": 0.0,
-  "progress_note": "211天，理論進度封頂100%，部署77.0%，依公式不追加，剩餘以買點為準",
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "目前同步",
   "agg_ladder": {
     "done": false,
     "level": 2,
     "amount": 1173.75,
     "triggered": false,
-    "reason": "VIX 25.4（需 ≥32，差 6.6）｜QQQ 回檔 17.9%（需 ≥25%，差 7.1pp）"
+    "reason": "VIX 24.2（需 ≥32，差 7.8）｜QQQ 回檔 17.5%（需 ≥25%，差 7.5%）"
   },
-  "agg_benchmark_drawdown": 17.87,
-  "signal_change": "環境分數：70 → 70（+0），與昨日類似；衛星買點觸發延續",
+  "agg_benchmark_drawdown": 17.524942454642435,
+  "signal_change": "📌 環境分數：70 → 60（-10），訊號變化",
   "data_fetch_failures": []
 }
