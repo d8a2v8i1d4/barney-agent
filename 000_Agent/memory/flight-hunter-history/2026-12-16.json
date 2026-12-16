@@ -1,0 +1,74 @@
+[
+ {
+  "fingerprint": "endconfirm|Amex-LifeMiles|10pct-last-day-20261216",
+  "date": "2026-12-16",
+  "title": "[結束確認・今天最後一天] Amex MR → Avianca LifeMiles 10% 轉點加碼今天截止（12/16 23:59 MT＝台北 12/17 14:59，AwardWallet／BonusEagle 今日複查）：1,000 MR＝1,100 哩。LifeMiles 購哩 145%（至 12/18，頂級約 1.35¢/哩）通常比轉點划算，轉點前先比價。評分 參考。",
+  "url": "https://awardwallet.com/news/amex-membership-rewards/avianca-lifemiles-transfer-bonus/",
+  "category": "transfer_bonus",
+  "total_cost_twd": null,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-16"
+ },
+ {
+  "fingerprint": "endconfirm|Hyatt-Aeroplan|20pct-last-day-20261216",
+  "date": "2026-12-16",
+  "title": "[結束確認・今天最後一天] Hyatt → Aeroplan 20% 轉點加碼今天截止（12/16 23:59 ET＝台北 12/17 12:59）：5,000 Hyatt＝3,000 Aeroplan，比例仍差，僅記錄。評分 參考。",
+  "url": "https://www.bonuseagle.com/insights/current-transfer-bonuses-points-deals",
+  "category": "transfer_bonus",
+  "total_cost_twd": null,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-16"
+ },
+ {
+  "fingerprint": "new|Starlux-TH|year-end-sale-THB103905-ends-20261231-20261216",
+  "date": "2026-12-16",
+  "title": "[補收錄] 星宇泰國出發 YEAR-END SALE 2026：BKK/CNX→美國商務艙來回 THB 103,905 起（約 TWD 100,900，訂票至 12/31、旅行至 2027/6/30，促銷碼 JXAMCHAM2026，官網今日抓取）：美國航點 LAX/SFO/SEA/ONT/PHX＋AA/AS 國內轉機，Miami 明列、FLL 未明列，可試 open-jaw。未含 TPE→BKK positioning、目標日期票價未查，全程貴過 LifeMiles 試算 TWD 88,600–92,600；僅入 COSMILE 推定，挑戰計分 0%。評分 參考。",
+  "url": "https://www.starlux-airlines.com/flights/en-th/flights-from-thailand",
+  "category": "fll_cash",
+  "total_cost_twd": 100900,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-31"
+ },
+ {
+  "fingerprint": "new|COSMILE-Etihad|ATH-AUH-TPE-115K-20261216",
+  "date": "2026-12-16",
+  "title": "[補收錄] COSMILE 換 Etihad 拆票 ATH→AUH→TPE 商務艙單程 115,000 哩（ATH–AUH 45,000＋AUH–TPE 70,000，另收訂位費 $66＋稅，兩票獨立行李可能重掛）：2027/6/6–6/8 有位未驗證，貴過 FB AMS→TPE 65,000 哩／Aeroplan ATH→TPE 92,500 點／LifeMiles IST→TPE 75,000 哩，僅適合 COSMILE 餘額閒置者。哩程票不入帳。評分 參考。",
+  "url": "https://pokem.tw/starluxairlines-cosmile-intro04/",
+  "category": "ath_award",
+  "total_cost_twd": null,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": null
+ },
+ {
+  "fingerprint": "update|Etihad|20pct-off-unverified-20261216",
+  "date": "2026-12-16",
+  "title": "[更新・待驗證] Etihad Guest 購哩 20% off（名義至 12/25）今日仍無法驗證：搜尋僅見已結束 60% bonus（11/12–11/22），BonusEagle 12/15 現行清單未列 Etihad，建議視為可能已下架，勿依此檔規劃買點。評分 參考。",
+  "url": "https://onemileatatime.com/deals/buy-etihad-guest-miles/",
+  "category": "buy_miles_promo",
+  "total_cost_twd": null,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-25"
+ },
+ {
+  "fingerprint": "update|Delta-match|2027-terms-unpublished-20261216",
+  "date": "2026-12-16",
+  "title": "[更新・時機釐清] Delta Medallion Status Match 規則無變動（90 天 $2,500 MQD＋1 趟 Delta-marketed），但現行官網條款為 2026 T&Cs、報名至 12/31/2026，2027 年條款尚未公布：「2027/1/13 送件」假設照例續辦；若 12/31 前用現行條款報名，90 天窗口約至 2027 年 4 月初，4/12 回程落在窗口外。建議 2027/1/1 起盯官網公布 2027 條款。評分 參考。",
+  "url": "https://www.delta.com/content/www/en_US/about-delta/business-programs/skymiles-medallion-status-match-challenge.html",
+  "category": "status_match",
+  "total_cost_twd": null,
+  "credit_program": "Delta",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-31"
+ }
+]
