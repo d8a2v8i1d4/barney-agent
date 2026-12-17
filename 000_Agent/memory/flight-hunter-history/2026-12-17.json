@@ -1,0 +1,62 @@
+[
+  {
+    "fingerprint": "new|AA|2027-thresholds-80k-140k-225k-announced-20261216",
+    "date": "2026-12-17",
+    "title": "AA 2027 AAdvantage 門檻調漲：Platinum 80,000／Platinum Pro 140,000／EP 225,000 LP（2027-03-01 起），Gold 維持 40,000，新增 Silverbird 10,000 LP；ISP 首期門檻未變",
+    "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-program-updates.html",
+    "category": "status_match",
+    "total_cost_twd": null,
+    "credit_program": "AA",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": null
+  },
+  {
+    "fingerprint": "new|Etihad|MilesBooster-40pct-off-ends-20261219",
+    "date": "2026-12-17",
+    "title": "Etihad MilesBooster 最高 40% off 至 2026-12-19：回溯加購過去 18 個月累積哩程最高 6 倍，價值取決於既有累積",
+    "url": "https://www.etihad.com/en/etihadguest/earn-miles/accelerate-your-miles",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-19"
+  },
+  {
+    "fingerprint": "update|Amex-Hyatt|transfer-bonus-taipei-expiry-20261217",
+    "date": "2026-12-17",
+    "title": "Amex MR→LifeMiles 10% 台北 2026-12-17 14:59 到期；Hyatt→Aeroplan 20% 台北同日 12:59 到期",
+    "url": "https://awardtravelfinder.com/transfer-bonuses/amex-membership-rewards",
+    "category": "transfer_bonus",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-17"
+  },
+  {
+    "fingerprint": "update|Etihad|buy-20pct-off-unverified-ends-20261225",
+    "date": "2026-12-17",
+    "title": "Etihad 買哩 20% off 名義至 2026-12-25：第三方清單 12/16 仍列、官方買哩頁未確認，勿以此規劃",
+    "url": "https://awardtravelfinder.com/buy-points",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-25"
+  },
+  {
+    "fingerprint": "new|Delta|TPE-SEA-J-140k-20261213-snapshot",
+    "date": "2026-12-17",
+    "title": "Delta SkyMiles TPE–SEA 直飛商務艙觀測 140,000 哩 + $41.21 單程（12/13 快照，目標日未驗證；貴於 LifeMiles 83,220／Atmos 75,000）",
+    "url": "https://www.awardtool.com/award-flights/taipei-tpe-to-seattle-sea/business-class",
+    "category": "fll_award",
+    "total_cost_twd": null,
+    "credit_program": "Delta",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": null
+  }
+]
