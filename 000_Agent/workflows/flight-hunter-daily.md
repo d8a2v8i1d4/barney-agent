@@ -13,13 +13,15 @@
    * 回程：2027/04/12 抵達台北（或 4/11 從 FLL 出發）
    * 美國無直飛 FLL，**必須轉機**，轉機點與執飛航司不拘，以「總成本 + 可入帳的高卡計畫」綜合評分。
 
-2. **【行程 2：五月底歐洲 Open-jaw】**
-   * 去程 TPE → MXP：**已確定使用長榮 Infinity MileageLands 酬賓票，不需搜尋、不需報價。**
-   * 回程 **ATH（雅典）→ TPE 單程**：ATH 出發日 2027/06/06 ~ 06/08，最晚 06/09 抵台。
-   * 這是單程需求，歐洲出發的單程現金商務艙通常不划算，**哩程票與買哩程套利是這段的主戰場**。
+2. **【行程 2：五月底歐洲 Open-jaw】**（2026-12-19 更新現況）
+   * 去程 TPE → MXP：長榮 BR95（2027/05/27）酬賓票**候補中、尚未開票**。不需搜尋現金票價；備案決策點約 2027/05/20（候補未清才啟動備案，如華航 TPE→FRA 現金票或 Virgin 訂華航夥伴票）。
+   * 回程 **已開票，不需再找 ATH→TPE 方案**：2027/06/08 QR208 ATH→DOH + QR858 DOH→ICN，商務艙 2 人，150,000 Avios，2027/06/09 17:05 抵達 ICN。
+   * **唯一未訂段：ICN → TPE**（2027/06/09 晚間，2 人，經濟艙即可；曾查到 CI163 20:05–21:50 約 USD 535/2 人，訂票前須確認行李額度）。與 QR858 是分開的票，需入境韓國提行李、T1→T2 轉航廈，轉機緩衝約 3 小時。日報只需追蹤這一段的票價／哩程位變化，不要再報 ATH 出發的替代方案（除非史詩級 Bug 票）。
 
 ### 🎯 Status Match / 挑戰策略背景（決定「該入帳哪家」的核心邏輯）
-* Barney 目前持有 **United Premier Gold（Star Alliance Gold）**，大概率無法在 2027 年 1 月的期限前保級。
+* Barney 目前持有 **United Premier Gold（Star Alliance Gold）**，大概率無法在 2027 年 1 月的期限前保級；另有 **China Airlines Gold（SkyTeam Elite）**，已續期至 2028/11/30，華夏哩程餘額 13,860（2026-12-14）。
+* 已查證的排除項（不要再推）：**SAS EuroBonus** €199 直升 Gold 明文排除台灣居民；**Flying Blue 付費 Status Match** 台灣已關閉、只剩候補名單（加入候補免費、不消耗一生一次資格）；**Kenya Airways Asante** 付費 match 排除台灣居民；**Accor** 狀態追蹤 Barney 已指示不用管。
+* 時機已定案：**Delta 挑戰**約 2027/01/12–13 送件（先確認 2027 條款），讓 90 天窗口涵蓋 4/12 回程；**AA Instant Status Pass** 若要走，約 2027/01/05–12 註冊。oneworld 雙重入帳（double-dipping）2027/01 起加強執法，權益跟 PNR 上的會員號走，推薦入帳方式時須留意。
 * 計畫：**趁 UA Gold 仍有效的窗口**，向以下計畫申請 Status Match / Challenge，再用行程 1、行程 2 的航段完成挑戰門檻：
   * **AA AAdvantage**（oneworld Sapphire；另有 Instant Status Pass 進行中，需追蹤 Loyalty Points 門檻）
   * **Delta SkyMiles Medallion**（SkyTeam Elite Plus；追蹤 MQD 門檻）
@@ -29,7 +31,8 @@
 * 每一筆推薦票必須標註：**可入帳計畫、預估入帳的挑戰計分（LP / MQD / Atmos points / XP）、佔挑戰門檻的百分比**。無法對任何目標計畫入帳的票，評分自動扣 15 分。
 
 ### 💳 點數與哩程籌碼
-* 美國 Amex MR 餘額接近零；**Virgin Atlantic Flying Club 約 23,000 點**（可訂 Delta / KLM / Air France 等 SkyTeam 夥伴獎勵票，特別留意 Virgin 買點加碱與 Delta 夥伴票表）。
+* 美國 Amex MR 餘額接近零；**Virgin Atlantic Flying Club 88,596 點**（2026-12-08 Barney 確認；可訂 Delta / KLM / Air France / 華航等 SkyTeam 夥伴獎勵票。甜點：台北出發 501–1,000 哩帶商務艙單程 15,500 點，涵蓋首爾、釜山、福岡、熊本、鹿兒島、香港、馬尼拉、廣州；Virgin 官網查不到華航位，需先查 Flying Blue／Delta 再致電 Virgin 開票）。
+* **Turkish Miles&Smiles**：2026-12 已購 45,000 基礎哩（USD 1,350），加碼級距（100%/125%/150%）與入帳尚未確認，不要假設餘額或已用於任何行程。
 * 台灣 Amex MR 持續累積中，關注轉點加碼：國泰 Asia Miles、阿聯酋 Skywards、新航 KrisFlyer、長榮 Infinity MileageLands、華航華夏哩程，以及可轉星盟／寰宇／天合之加碼。
 * **買哩程套利重點計畫**（每次都要查有無購點促銷）：Avianca LifeMiles、Alaska Atmos Rewards、Virgin Atlantic、Air Canada Aeroplan、Etihad Guest、Turkish Miles&Smiles、Flying Blue、Qatar Privilege Club / BA Avios、Emirates Skywards。
 
@@ -60,13 +63,12 @@ ls 000_Agent/memory/flight-hunter-history/*.json 2>/dev/null | sort -r | head -7
 - 台北 邁阿密 勞德代爾堡 商務艙 2027 促銷
 - site:flyertalk.com/forum/premium-cabin-fares Taipei 2027
 
-**類別 B：行程 2 回程（ATH → TPE 單程，2027/6/6–6/8）**
-- Athens to Taipei business class one way June 2027
-- Turkish Airlines ATH IST TPE business class award availability 2027
-- Emirates ATH DXB TPE business class award 2027
-- KLM ATH AMS TPE business class fare 2027
-- 雅典 台北 商務艙 單程 哩程票 2027
-- Europe to Asia one way business class deal 2027
+**類別 B：行程 2 未訂段（ICN → TPE，2027/6/9 晚間，2 人）**
+- Seoul Incheon to Taipei flight June 9 2027 evening fare
+- China Airlines CI163 ICN TPE fare baggage
+- 首爾 台北 機票 2027 年 6 月 促銷
+- Virgin Atlantic China Airlines award availability Seoul Taipei
+（ATH→ICN 已開票，不要再搜 ATH 出發替代方案）
 
 **類別 C：買哩程套利與購點促銷**
 - LifeMiles buy miles promotion 2026 2027
@@ -109,7 +111,7 @@ ls 000_Agent/memory/flight-hunter-history/*.json 2>/dev/null | sort -r | head -7
 - 允許重報並標註 **[更新]**：價格降幅 ≥ 10%、獎勵票位子在目標日期新釋出、購點加碼幅度提高 ≥ 15 個百分點、Status Match 規則變動。
 
 ### 第四步：個人化篩選與三軌試算
-**時間限縛**：不符合 2027/3/31–4/12（±1 天）或 2027/6/6–6/9 的內容直接丟棄，除非是史詩級 Bug 票或不限日期的購點促銷。
+**時間限縛**：不符合 2027/3/31–4/12（±1 天）或 2027/6/9 ICN→TPE 的內容直接丟棄，除非是史詩級 Bug 票或不限日期的購點促銷。
 
 每筆候選票必須跑三軌試算：
 1. **現金軌**：全程現金商務艙總價（含轉機段），TWD 計價。
@@ -121,13 +123,13 @@ ls 000_Agent/memory/flight-hunter-history/*.json 2>/dev/null | sort -r | head -7
 ### 第五步：CP 值量化評分 matrix
 🔥 **神級票（90+）**
 - 行程 1 來回商務艙總成本 < 75,000 TWD，且可入帳目標計畫並達挑戰門檻 ≥ 40%。
-- 行程 2 ATH→TPE 單程商務艙（現金或買哩程換算）總成本 < 35,000 TWD。
+- 行程 2 ICN→TPE（2 人）總成本明顯低於 CI163 基準約 USD 535，或出現可用 Virgin 15,500 點／人訂到的華航商務艙位。
 - 購點促銷使換票成本比現金票低 ≥ 40%，且目標日期有位。
 - 頂級產品（Qsuite、Emirates 新版、Turkish 新版商務艙等）在目標日期釋出獎勵票。
 
 ✅ **強推（75–89）**
 - 行程 1 總成本 75,000–100,000 TWD 且可入帳目標計畫。
-- 行程 2 總成本 35,000–50,000 TWD。
+- 行程 2 ICN→TPE 價格或哩程位出現值得下手的變化。
 - 購點促銷加碼 ≥ 100%，或 Amex 轉點加碼 ≥ 30%。
 - Status Match 規則變動使目前 UA Gold 可申請、且挑戰窗口能涵蓋行程 1。
 
@@ -135,7 +137,7 @@ ls 000_Agent/memory/flight-hunter-history/*.json 2>/dev/null | sort -r | head -7
 - 成本合理但轉機 2 次以上、需過夜（需扣酒店成本）、或無法入帳任何目標計畫。
 
 ❌ **不報**
-- 行程 1 總成本 > 130,000 TWD 或行程 2 > 65,000 TWD 且硬體普通。
+- 行程 1 總成本 > 130,000 TWD；ATH 出發的替代回程方案（已開票，不報）。
 - 無法涵蓋目標日期的促銷。
 
 ### 第六步：產出今日狀態報告（⚠️ 情況 A、B 都要寄信）
@@ -172,7 +174,7 @@ ls 000_Agent/memory/flight-hunter-history/*.json 2>/dev/null | sort -r | head -7
 </p>
 
 <!-- 區塊二：行程 2 -->
-<h3>🏛️ 行程 2：ATH ➡️ TPE 單程商務艙（2027/06/06 – 06/08 出發）</h3>
+<h3>🏛️ 行程 2：ICN ➡️ TPE 未訂段（2027/06/09 晚間，ATH→ICN 已開票）</h3>
 <p>
   ✅ <strong>[航空公司] ATH ➡️ [轉機點] ➡️ TPE 商務艙</strong><br>
   📅 <b>可用日期</b>：[例如：6/7 ATH–IST 商務 + 6/7 IST–TPE 商務]<br>
@@ -201,14 +203,14 @@ ls 000_Agent/memory/flight-hunter-history/*.json 2>/dev/null | sort -r | head -7
 
 <hr>
 <p style="color:#888;font-size:12px;">
-  🔧 本次執行：鎖定 2027/3/31–4/12 TPE⇄FLL 與 2027/6/6–6/9 ATH→TPE，WebSearch 成功 Y 個 / 失敗 Z 個<br>
+  🔧 本次執行：鎖定 2027/3/31–4/12 TPE⇄FLL 與 2027/6/9 ICN→TPE（ATH→ICN 已開票），WebSearch 成功 Y 個 / 失敗 Z 個<br>
   資料來源：FlyerTalk Premium Cabin, Secret Flying, Reddit r/awardtravel, 各計畫官網, Google Flights Matrix
 </p>
 ```
 
 Gmail create_draft 參數：
 - to: d8a2v8i1d4@gmail.com
-- subject: ✈️ [🔥2027 商務艙/哩程/高卡日報] 今日新增 N 筆：FLL 來回、ATH 回程、購點促銷與挑戰時機
+- subject: ✈️ [🔥2027 商務艙/哩程/高卡日報] 今日新增 N 筆：FLL 來回、ICN→TPE、購點促銷與挑戰時機
 - **htmlBody**: 上方 HTML
 - body: 一兩行純文字摘要（給不支援 HTML 的信箱看）
 
@@ -220,7 +222,7 @@ Gmail create_draft 參數：
 
 ```html
 <h2>✈️ [TODAY] 2027 商務艙日報：今日無新情報</h2>
-<p style="color:#666;font-size:13px;">✅ 排程正常執行完畢。今日搜尋 Y 個關鍵字，過濾 M 筆（皆為近 7 天已報過／日期不符）。TPE⇄FLL（3/31–4/12）、ATH→TPE（6/6–6/9）暫無新票價、哩程位、購點促銷或挑戰規則變動。</p>
+<p style="color:#666;font-size:13px;">✅ 排程正常執行完畢。今日搜尋 Y 個關鍵字，過濾 M 筆（皆為近 7 天已報過／日期不符）。TPE⇄FLL（3/31–4/12）、ICN→TPE（6/9）暫無新票價、哩程位、購點促銷或挑戰規則變動。</p>
 <h3>⏳ 到期倒數</h3>
 <ul>
   <li>🚨 <b>[活動名稱]</b>：[M/D] 截止（剩 X 天）｜對行程 [1/2] 的意義：[一句話] ｜<a href="[URL]">來源</a></li>
@@ -289,5 +291,5 @@ push 失敗時（權限不足、rebase 衝突、non-fast-forward）**不要吞�
 - **三軌並列**：每筆票必須同時給現金軌、哩程軌、入帳軌，缺一軌即標註「資料不足」而非略過。
 - **日期精準過濾**：非目標日期的內容直接丟棄，除非是不限日期的購點促銷或史詩級 Bug 票。
 - **規則以當日搜尋為準**：Status Match 條件、挑戰門檻、購點上限等，一律引用今日查到的來源，不得依賴記憶中的舊規則。
-- **長榮 TPE→MXP 酬賓票已定案**，不重複搜尋。
+- **長榮 BR95 TPE→MXP 候補中**，不搜尋現金替代票；**ATH→ICN 已開票**，不報 ATH 出發替代方案。
 - **保留專業術語**：Positioning flight、Sweet spot、Cash fare、Award ticket、Amex MR、MQD、Loyalty Points、Status Match、Challenge、Buy miles 等英文術語一律保留。
