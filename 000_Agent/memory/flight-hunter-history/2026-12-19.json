@@ -1,0 +1,62 @@
+[
+ {
+  "fingerprint": "update|LifeMiles|145pct-last-hours-taipei-20261219-1359",
+  "date": "2026-12-19",
+  "title": "[更新・最後數小時] Avianca LifeMiles 購哩最高 145% bonus 台北時間 2026-12-19 13:59 截止（12/14–12/18 23:59 GMT-6，targeted）：125%／135%／145% 三檔，頂級約 1.35¢/哩。行程 1 TPE–SEA J 來回 166,440 哩＋稅約 $129.58，買 68,000 哩得 166,600 哩約 TWD 78,500，加 SEA–FLL positioning 全程約 TWD 88,600–92,600；目標日期有位未驗證，先查位再買，哩程不可退，哩程票不入帳。評分 強推（條件式）。",
+  "url": "https://www.avianca.com/en/legal-information/terms-and-conditions-deals-and-news",
+  "category": "buy_miles_promo",
+  "total_cost_twd": 90600,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "強推",
+  "deadline": "2026-12-19"
+ },
+ {
+  "fingerprint": "update|Atmos|90-100pct-last-day-20261219PT",
+  "date": "2026-12-19",
+  "title": "[更新・最後一天] Alaska Atmos Rewards 購點最高 90–100% bonus 至 2026-12-19 23:59 PT（台北 12/20 15:59，targeted，多數 90% 約 1.98¢/點、部分 100% 約 1.88¢/點）。行程 1 星宇 TPE–SEA J 75,000 點單程、來回 150,000 點買足約 TWD 93,000–98,000，另加 positioning 與訂位費逾 TWD 100,000，貴過 LifeMiles；saver 位目標日期未驗證、實價可能 175,000 點單程。買點不計挑戰 base points，哩程票不入帳。評分 參考。",
+  "url": "https://awardwallet.com/airlines/alaska-atmos-rewards/buy-alaska-miles",
+  "category": "buy_miles_promo",
+  "total_cost_twd": 100000,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-19"
+ },
+ {
+  "fingerprint": "update|Etihad|MilesBooster-40pct-off-last-day-20261219",
+  "date": "2026-12-19",
+  "title": "[更新・今天最後一天] Etihad MilesBooster 最高 40% off 至 2026-12-19：回溯加購過去 18 個月累積哩程最高 6 倍（上限 500,000 哩），一般 Buy Miles 無折扣；無既有累積者不適用。哩程票不入帳。評分 參考。",
+  "url": "https://www.etihad.com/en/etihadguest/earn-miles/accelerate-your-miles",
+  "category": "buy_miles_promo",
+  "total_cost_twd": null,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-19"
+ },
+ {
+  "fingerprint": "new|KenyaAirways-Asante|paid-match-taiwan-id-excluded-20261219",
+  "date": "2026-12-19",
+  "title": "[新・排除確認] Kenya Airways Asante Rewards 付費 Status Match（SkyTeam Elite Plus，2026/12 核准加 2,500 點至 12/31）明確排除台灣證件持有人（與阿根廷、中國、香港同列），Barney 不符資格，勿付費。Flying Blue 付費 match 台灣檔亦已列 recently ended。評分 參考。",
+  "url": "https://milesmosaic.com/articles/kenya-airways-status-match-skyteam-elite-plus",
+  "category": "status_match",
+  "total_cost_twd": null,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-31"
+ },
+ {
+  "fingerprint": "new|oneworld|double-dipping-crackdown-20261219",
+  "date": "2026-12-19",
+  "title": "[新] oneworld 打擊 status double dipping：聯盟權益以 PNR 中常旅客號碼為準，同一航班只能累積／使用一個計畫權益，航司可拒絕與登機證不符的貴賓室使用，AA 預計 2027/01 起執行。影響 AA／Atmos Sapphire 閃卡策略：用哪家權益就須入帳哪家。評分 參考。",
+  "url": "https://www.pointswellmade.co.uk/post/oneworld-cracks-down-on-status-double-dipping-for-lounge-access",
+  "category": "status_match",
+  "total_cost_twd": null,
+  "credit_program": "AA",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": null
+ }
+]
