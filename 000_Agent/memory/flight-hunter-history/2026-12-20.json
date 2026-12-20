@@ -1,0 +1,50 @@
+[
+ {
+  "fingerprint": "endconfirm|LifeMiles-Atmos|no-successor-20261220",
+  "date": "2026-12-20",
+  "title": "[結束確認] LifeMiles 145%（台北 2026-12-19 13:59 截止）與 Atmos 90-100%（2026-12-19 PT 截止）今日確認皆無新一輪接檔，標準價買哩不划算；行程 1 最便宜買哩路徑暫時消失，等下一檔。哩程票不入帳。評分 參考。",
+  "url": "https://jayflyer.com/deals/lifemiles-buy-miles",
+  "category": "buy_miles_promo",
+  "total_cost_twd": null,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": null
+ },
+ {
+  "fingerprint": "update|FB-buymiles|80pct-ends-20261221-lastcall-20261220",
+  "date": "2026-12-20",
+  "title": "[更新・最後倒數] Flying Blue 買哩最高 80% bonus 2026-12-21 23:59 CET 截止（台北 12/22 06:59，買 50,000-100,000 哩享 80%，約 1.69c/哩），今日確認無延長。行程 2 試算：FB ICN-TPE 商務觀測 27,000 哩/人，2 人 54,000 哩買 30,000 得 54,000 約 TWD 28,800+稅，貴過 CI163 現金約 TWD 16,900/2 人，且 2027/06/09 有位未驗證；Virgin 現有 88,596 點已足夠 15,500x2。不建議投機買入。哩程票不入帳。評分 參考。",
+  "url": "https://onemileatatime.com/deals/buy-air-france-klm-flying-blue-miles/",
+  "category": "buy_miles_promo",
+  "total_cost_twd": 28800,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-21"
+ },
+ {
+  "fingerprint": "new|Etihad|award-sale-book-20261224-travel-janfeb2027",
+  "date": "2026-12-20",
+  "title": "[新・日期不符已過濾] Etihad Guest 酬賓票特賣最高 50% off，訂票至 2026-12-24，旅遊 2027-01-10 至 02-28，不符行程 1（3/31-4/12）與行程 2（6/9），不列入推薦，僅記錄截止日。評分 參考。",
+  "url": "https://milesmosaic.com/articles/etihad-guest-award-sale-2027",
+  "category": "buy_miles_promo",
+  "total_cost_twd": null,
+  "credit_program": "none",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": "2026-12-24"
+ },
+ {
+  "fingerprint": "update|AA-ISP|review-at-least-4-weeks-20261220",
+  "date": "2026-12-20",
+  "title": "[更新・時機] AA Instant Status Pass 門檻無變動（United Premier Gold->Platinum，每 4 個月 25,000 LP x3 phase，官方明列接受 2027/01 到期 United 會籍），但官方頁明寫審核至少 4 週：若要走 AA，2027/01/05-12 註冊勿再往後壓。Delta 仍 2026 條款（90 天 2,500 MQD+1 趟 Delta-marketed 非 Basic，報名至 12/31），2027 條款未公布，維持 2027/01/12-13 送件；須自查過去 3 年 Delta-marketed 非 Basic 1 趟資格。評分 參考。",
+  "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html",
+  "category": "status_match",
+  "total_cost_twd": null,
+  "credit_program": "AA",
+  "challenge_progress_pct": 0,
+  "rating": "參考",
+  "deadline": null
+ }
+]
