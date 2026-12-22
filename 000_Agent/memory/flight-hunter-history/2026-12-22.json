@@ -1,0 +1,62 @@
+[
+  {
+    "fingerprint": "new|Atmos|status-match-6mo-segments-ends-20270131-20261222",
+    "date": "2026-12-22",
+    "title": "[新] Atmos Rewards 限時 Status Match 加碼（12/21 公布）：United Premier Gold → Atmos Gold（oneworld Sapphire），試用期 6 個月，飛 Alaska/Hawaiian 合格航段 8 段保 Gold（4 段 Silver、20 段 Platinum，Saver/哩程票不計），達標至 2029/1/31，2027/1/31 前申請。⚠️ 僅限美國/加拿大合法居民，Barney 台灣居民不符資格；期間不能改選標準版點數挑戰。評分 參考。",
+    "url": "https://awardwallet.com/airlines/alaska-atmos-rewards/alaska-status-match",
+    "category": "status_match",
+    "total_cost_twd": null,
+    "credit_program": "Atmos",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2027-01-31"
+  },
+  {
+    "fingerprint": "verify|SAS|taiwan-id-not-eligible-official-faq-20261222",
+    "date": "2026-12-22",
+    "title": "[驗證確認] SAS EuroBonus €199 付費 match 官方 FAQ 合格證件國家清單未含台灣，二手報導「僅排除中國/巴西/阿根廷」與官方不符；United Gold 雖對應 EuroBonus Gold（SkyTeam Elite Plus）無飛行挑戰，Barney 不符資格勿付費，維持排除結論。評分 參考。",
+    "url": "https://sas.statusmatch.com/faq/",
+    "category": "status_match",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": null
+  },
+  {
+    "fingerprint": "new|Etihad-Starlux|SEA-TPE-J-140k-20261222",
+    "date": "2026-12-22",
+    "title": "[補收錄] Etihad Guest 可兌換星宇：SEA→TPE 商務艙 140,000 哩＋稅約 USD 67 單程（12/14 報導），FLL⇄SEA positioning 另計，目標日期有位未驗證；貴過 Atmos saver 75,000 點，Etihad 無買哩促銷（20% off 至 12/25 未驗證），哩程票不入帳。評分 參考。",
+    "url": "https://jayflyer.com/news/etihad-guest-starlux-awards",
+    "category": "fll_award",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": null
+  },
+  {
+    "fingerprint": "endconfirm|FlyingBlue|80pct-ended-taipei-20261222-0659",
+    "date": "2026-12-22",
+    "title": "[結束確認] Flying Blue 買哩最高 80% bonus 已於台北 2026-12-22 06:59 截止、無延長（12/21 23:59 CET，約 1.69¢/哩）；12 月 Promo Rewards 訂票至 12/31、旅遊至 2027/5/31 為歐洲⇄北美航線，不解決 TPE⇄FLL，ICN→TPE 6/9 超出期限。評分 參考。",
+    "url": "https://onemileatatime.com/deals/buy-air-france-klm-flying-blue-miles/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-21"
+  },
+  {
+    "fingerprint": "update|Emirates|25pct-last-day-taipei-20261223-0359",
+    "date": "2026-12-22",
+    "title": "[更新・今天最後一天] Emirates Skywards 買哩最高 25% bonus 至 2026-12-22 23:59 GST（台北 12/23 03:59，targeted，約 2.40¢/哩）；價格偏貴、無已驗證甜點位，不建議，哩程票不入帳。評分 參考。",
+    "url": "https://www.emirates.com/english/special-offers/early-bird-bonus-miles",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-22"
+  }
+]
