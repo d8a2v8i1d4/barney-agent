@@ -1,0 +1,62 @@
+[
+  {
+    "fingerprint": "ICN-TPE|VirginAtlantic|7000pts-economy|2027-06|awardtool.com",
+    "date": "2026-12-23",
+    "title": "[新候選] Virgin Atlantic ICN→TPE 經濟艙 7,000 點＋稅 US$17.87／人（AwardTool 12/19 快照，67 個日期曾出現；2027/06/09 晚間 2 人未驗證，執飛顯示 KE/MF 未證實為 CI163）。2 人共 14,000 點＋US$35.74，既有餘額 88,596 足夠。哩程票不入帳。評分 76 強推候選",
+    "url": "https://www.awardtool.com/award-flights/seoul-icn-to-taipei-tpe/economy",
+    "category": "icn_award",
+    "total_cost_twd": 1130,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "強推",
+    "deadline": null
+  },
+  {
+    "fingerprint": "buy-miles|EVA-InfinityMileageLands|35pct-off-50k|2026-12|pokem.tw",
+    "date": "2026-12-23",
+    "title": "[新] 長榮無限萬哩遊買哩「新年迎好哩」最高 65 折（12/22–2027/01/08 台北）：50,000 哩以上 65 折約 NT$0.871/哩；每次兌換購買哩程不得超過所需總哩程 50%、不可退款。行程1只能補一半，先查位再買。評分 68 參考",
+    "url": "https://pokem.tw/eva-air-buy-miles-sale-20270108/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": 43550,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2027-01-08"
+  },
+  {
+    "fingerprint": "buy-points|VirginAtlantic|80pct|2026-12|onemileatatime.com",
+    "date": "2026-12-23",
+    "title": "[補收錄] Virgin Atlantic 買點最高 80% 加碼至 12/31 23:59 GMT（125,000–400,000 點，約 1.39–1.40 美分/點）；換 Delta One 長程 165,000 點不便宜，既有餘額足夠 ICN→TPE，不需買。評分 65 參考",
+    "url": "https://onemileatatime.com/deals/buy-virgin-atlantic-flying-club-points/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-31"
+  },
+  {
+    "fingerprint": "buy-points|Aeroplan|30pct-off|2026-12|awardwallet.com",
+    "date": "2026-12-23",
+    "title": "[新] Aeroplan 買點最高 30% off 至 2027/01/08 23:59 PT（110,000–250,000 點，約 1.83 美分/點，可能定向）；貴於上一檔 100% 加碼，僅查到目標日 saver 位才補點。評分 62 參考",
+    "url": "https://awardwallet.com/airlines/air-canada-aeroplan/buy-aeroplan-points",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2027-01-08"
+  },
+  {
+    "fingerprint": "promo-rewards|FlyingBlue|dec2026-45k|2026-12|onemileatatime.com",
+    "date": "2026-12-23",
+    "title": "[新] Flying Blue 12 月 Promo Rewards：訂票至 12/31、旅遊至 2027/05/31，長程商務艙 45,000 哩起（Light），歐洲⇄Miami 在名單；無台北段，ICN→TPE 6/9 超出旅遊期。評分 66 參考",
+    "url": "https://onemileatatime.com/deals/flying-blue-promo-rewards/",
+    "category": "fll_award",
+    "total_cost_twd": null,
+    "credit_program": "FlyingBlue",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-31"
+  }
+]
