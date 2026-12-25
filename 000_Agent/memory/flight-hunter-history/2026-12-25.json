@@ -1,0 +1,38 @@
+[
+  {
+    "fingerprint": "buy-miles|ChinaAirlines-Dynasty|40pct-off-10k|2026-12|pokem.tw",
+    "date": "2026-12-25",
+    "title": "華航華夏買哩6折 12/24-12/26 買10000哩以上每1000哩US$24 每哩約NT$0.81",
+    "url": "https://pokem.tw/china-airlines-buy-miles-sale-20261226/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": 8079,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-26"
+  },
+  {
+    "fingerprint": "update|Etihad|buy-miles-20pct-off-last-day-20261225",
+    "date": "2026-12-25",
+    "title": "Etihad Guest買哩20% off今天12/25最後一天",
+    "url": "https://smartwithpoints.co.uk/p/oneworld-lounge-access-one-frequent-flyer-number",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-25"
+  },
+  {
+    "fingerprint": "confirm|Delta-AA-Atmos-FB|status-match-no-change-20261225",
+    "date": "2026-12-25",
+    "title": "Delta/AA/Atmos/FB挑戰規則無變動 Delta維持2027/1/12-13送件 AA ISP維持1/5-12註冊",
+    "url": "https://faretracker.ai/blog/delta-status-match",
+    "category": "status_match",
+    "total_cost_twd": null,
+    "credit_program": "Delta",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-31"
+  }
+]
