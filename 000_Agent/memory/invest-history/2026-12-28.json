@@ -1,11 +1,11 @@
 {
   "date": "2026-12-28",
   "total_score": 55,
-  "vix": 14.82,
-  "yield_10y": 5.028,
-  "yield_2y": 4.855,
-  "dxy": 106.06,
-  "usd_twd": 33.0,
+  "vix": 14.819999694824219,
+  "yield_10y": 5.0279998779296875,
+  "yield_2y": 4.82,
+  "dxy": 106.12899780273438,
+  "usd_twd": 33.034000396728516,
   "etf_scores": {
     "SMH": 75,
     "SOXX": 70,
@@ -25,18 +25,27 @@
     "AMZN": 45
   },
   "upcoming_earnings": {},
-  "recommendation": "🟡 中性偏多｜核心：已完成，不動 $0｜衛星：[買點觸發] 今日重掛 SMH $500 限價 $440（收 $448.65，限價低1.9%，觸價才成交；SOXX $141.76 距 $140 差1.2%備選，擇一）｜進攻：暫不動 $0（等第2階：VIX 14.82需≥32差17.18｜QQQ回檔10.2%需≥25%差14.8pp，觸發部署$1,173.75）｜今日總建議部署 $500（限價單）",
-  "portfolio_progress": 0.7704448,
+  "recommendation": "🟡 中性偏多｜核心：維持月 DCA $2,300｜衛星：觀望，只挑分數>70 加 $500｜建議標的：SMH（分數 75）｜進攻：暫不動（等第 2 階：VIX 14.8（需 ≥32，差 17.2）｜QQQ 回檔 10.2%（需 ≥25%，差 14.8%））",
+  "portfolio_progress": 0.7704447999999999,
   "deployed_usd": 19261.12,
-  "progress_note": "已過223天，逾180天原時程，剩餘$5,738.88為機會彈藥（衛星$3,207、進攻$2,423.75）",
+  "market_value_usd": 18305.574610275267,
+  "unrealized_pnl_usd": -955.5453897247316,
+  "unrealized_return": -0.04961006367878564,
+  "cost_usd": 19261.12,
+  "fee_usd": 0.0,
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "目前同步",
   "agg_ladder": {
     "done": false,
     "level": 2,
     "amount": 1173.75,
     "triggered": false,
-    "reason": "VIX 14.82（需 ≥32，差 17.18）｜QQQ 回檔 10.2%（需 ≥25%，差 14.8pp）"
+    "reason": "VIX 14.8（需 ≥32，差 17.2）｜QQQ 回檔 10.2%（需 ≥25%，差 14.8%）"
   },
-  "agg_benchmark_drawdown": 10.22,
-  "signal_change": "環境分數55→55（+0），週末休市以12/24收盤為準，精簡版；今日依計畫重掛SMH限價單；更正12/27歷史檔誤寫核心DCA",
+  "agg_benchmark_drawdown": 10.219281672644863,
+  "signal_change": "環境分數：55 → 55（+0），與昨日類似",
   "data_fetch_failures": []
 }
