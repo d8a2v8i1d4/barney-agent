@@ -642,7 +642,9 @@ def last_trade_date(portfolio, layer_key):
 def build_action_html(ctx):
     """把「今天到底要不要動、動多少、在等什麼」講成人話。"""
     # --- 核心層：月度 DCA 時機 ---
-    if ctx["core_due"]:
+    if ctx.get("core_done"):
+        core = "✅ <b>核心層：已買滿，不動 $0</b>"
+    elif ctx["core_due"]:
         plan = "、".join(
             (f"{c['ticker']} ≈{c['shares']:.2f} 股（${c['amount']:,.0f}）"
              if c["shares"] is not None else f"{c['ticker']}（現價暫缺）")
@@ -968,7 +970,11 @@ def main():
         dca_amount *= 1.2
     elif "減半" in progress_note:
         dca_amount *= 0.5
-    core_due = (days_since_core is None) or (days_since_core >= DCA_CYCLE_DAYS)
+    core_remaining = layers_raw["core"].get("remaining", 0)
+    core_done = core_remaining <= 200
+    if core_done:
+        core_action = "已買滿，不動 $0"; dca_amount = 0.0
+    core_due = (not core_done) and ((days_since_core is None) or (days_since_core >= DCA_CYCLE_DAYS))
     core_plan = []
     for tk, w in CORE_SPLIT:
         p = price_lookup.get(tk)
@@ -1030,7 +1036,7 @@ def main():
         "failures": failures,
         # 持倉損益 + 今日行動
         "pnl": pnl,
-        "core_due": core_due, "days_since_core": days_since_core,
+        "core_due": core_due, "core_done": core_done, "days_since_core": days_since_core,
         "last_core": last_core, "dca_amount": dca_amount, "core_plan": core_plan,
         "sat_best": sat_best,
     }
