@@ -1,0 +1,38 @@
+[
+  {
+    "fingerprint": "update|Starlux-Thailand|year-end-sale-roundtrip-domestic-connect-20261230",
+    "date": "2026-12-30",
+    "title": "[更新] 星宇泰國 Year-End Sale 核實：THB 103,905 為含稅來回商務艙起價，美國境內 Alaska/American 轉機適用促銷且須同票，訂票至 2026-12-31、美國旅行至 2027-06-30 涵蓋行程1；但促銷條款未明列 FLL/MIA，是否能用促銷價開到 FLL 未明，且須泰國出發加 positioning 段，總成本資料不足不建議趕截止下手。評分參考約62。",
+    "url": "https://www.starlux-airlines.com/flights/en-th/flights-from-thailand",
+    "category": "fll_cash",
+    "total_cost_twd": 100900,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-31"
+  },
+  {
+    "fingerprint": "update|VirginAtlantic|ICN-TPE-snapshot-carriers-KE-VN-not-CI-20261230",
+    "date": "2026-12-30",
+    "title": "[更新] Virgin ICN→TPE 快照至 12/29：經濟 7,000 點、商務 15,500 點＋稅 US$17.87/人價格不變，但商務艙營運航司顯示 KE/VN 未列 CI，不能視為 CI163 有 Virgin 位；2027/06/09 晚間 2 人仍未驗證。現金基準 CI163 約 USD535/2人無新價。哩程票不入帳。評分參考。",
+    "url": "https://www.awardtool.com/award-flights/seoul-icn-to-taipei-tpe/business-class",
+    "category": "ath_award",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": null
+  },
+  {
+    "fingerprint": "confirm|Delta-AA-Atmos-FB|status-match-no-change-20261230",
+    "date": "2026-12-30",
+    "title": "[確認] Status Match 規則無變動：Delta 2026 條款報名至 2026-12-31 明天截止、2027 條款仍未公布，維持約 2027/1/12-13 送件但有銜接風險待 Barney 決定；AA ISP UA Gold→Platinum 每4個月 25,000 LP 維持 2027/1/5-12 註冊；Atmos 限美加居民、FB 台灣關閉只能 waitlist。購點無新檔，Chase→Virgin +40% 今天截止。評分參考。",
+    "url": "https://www.delta.com/eu/en/skymiles/medallion-program/status-match-challenge",
+    "category": "status_match",
+    "total_cost_twd": null,
+    "credit_program": "Delta",
+    "challenge_progress_pct": null,
+    "rating": "參考",
+    "deadline": "2026-12-31"
+  }
+]
