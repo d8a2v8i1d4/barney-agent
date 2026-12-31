@@ -1,0 +1,50 @@
+[
+  {
+    "fingerprint": "deadline|Delta-StatusMatch|2026-terms-last-day-20261231",
+    "date": "2026-12-31",
+    "title": "[到期] Delta Status Match Challenge 2026條款報名12/31截止，2027條款未公布；原定2027/1/12-13送件有銜接風險，Gold門檻2500 MQD/90天。評分參考",
+    "url": "https://awardwallet.com/airlines/delta-skymiles/delta-status-match/",
+    "category": "status_match",
+    "total_cost_twd": null,
+    "credit_program": "Delta",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-31"
+  },
+  {
+    "fingerprint": "deadline|VirginAtlantic|buy-points-80pct-last-day-20261231",
+    "date": "2026-12-31",
+    "title": "[到期] Virgin Atlantic買點最高+80%至2026-12-31 23:59 GMT（台北1/1 07:59），125000點以上才有80%約1.39-1.40c/點；餘額88596足行程2，無已驗證目標位不囤。評分參考",
+    "url": "https://awardwallet.com/news/current-promotions-buy-points-miles/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-31"
+  },
+  {
+    "fingerprint": "deadline|Starlux-Thailand|year-end-sale-last-day-20261231",
+    "date": "2026-12-31",
+    "title": "[到期] 星宇泰國Year-End Sale訂票至2026-12-31，THB103905含稅來回商務起、美國境內轉機適用但FLL/MIA促銷價未明，須泰國出發，不建議趕截止。評分參考",
+    "url": "https://www.starlux-airlines.com/flights/en-th/flights-from-thailand",
+    "category": "fll_cash",
+    "total_cost_twd": 100900,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2026-12-31"
+  },
+  {
+    "fingerprint": "confirm|AA-Atmos-FB|status-match-no-change-20261231",
+    "date": "2026-12-31",
+    "title": "[確認] AA ISP維持2027/1/5-12註冊 UA Gold->Platinum每4個月25000 LP審核至少4週；Atmos限美加居民、FB台灣關閉waitlist、SAS/Kenya排除台灣；FLL/ICN無目標日期新票新位，購點無新檔。評分參考",
+    "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html",
+    "category": "status_match",
+    "total_cost_twd": null,
+    "credit_program": "AA",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": null
+  }
+]
