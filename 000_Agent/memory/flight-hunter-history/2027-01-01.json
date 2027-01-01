@@ -1,0 +1,38 @@
+[
+  {
+    "fingerprint": "confirm|Delta-AA-Atmos-FB|status-match-no-change-20270101",
+    "date": "2027-01-01",
+    "title": "[確認] Status Match無變動：Delta 2027條款仍未公布維持1/12-13送件(送件前再查官方頁,trial身分風險) Gold 2500 MQD/90天；AA ISP維持1/5-12註冊 UA Gold->Platinum每4個月25000 LP；Atmos限美加、FB台灣已結束、Kenya/SAS排除不推；United 2027版early Jan重開門檻待公布備援。評分參考",
+    "url": "https://awardwallet.com/airlines/delta-skymiles/delta-status-match/",
+    "category": "status_match",
+    "total_cost_twd": null,
+    "credit_program": "Delta",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2027-01-13"
+  },
+  {
+    "fingerprint": "deadline|Hilton-Cathay|2x-conversion-ends-20270104",
+    "date": "2027-01-01",
+    "title": "[倒數] Hilton->Cathay Asia Miles 2x至2027-01-04剩3天，10000 Hilton=2000 Asia Miles弱兌換僅補缺口入帳慢。評分參考",
+    "url": "https://www.cathaypacific.com/cx/en_TH/offers/current/2026_yearendbonusmiles.html",
+    "category": "transfer_bonus",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2027-01-04"
+  },
+  {
+    "fingerprint": "confirm|BuyMiles|no-new-promo-20270101",
+    "date": "2027-01-01",
+    "title": "[確認] 購點無新檔：Virgin+80%/LifeMiles/Atmos/FB/Avios皆12月截止無1月新檔；仍有效Aeroplan30%off與長榮65折至1/8、華航6折(45k+)與COSMILE+60%至1/12。FLL/ICN無目標日期新票新位CI163基準未變。評分參考",
+    "url": "https://pokem.tw/eva-air-buy-miles-sale-20270108/",
+    "category": "buy_miles_promo",
+    "total_cost_twd": null,
+    "credit_program": "none",
+    "challenge_progress_pct": 0,
+    "rating": "參考",
+    "deadline": "2027-01-12"
+  }
+]
