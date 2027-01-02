@@ -1,18 +1,18 @@
 {
   "date": "2027-01-02",
   "total_score": 50,
-  "vix": 17.69,
-  "yield_10y": 5.2,
-  "yield_2y": 4.98,
-  "dxy": 107.48,
-  "usd_twd": 33.13,
+  "vix": 17.690000534057617,
+  "yield_10y": 5.199999809265137,
+  "yield_2y": 4.82,
+  "dxy": 107.44000244140625,
+  "usd_twd": 33.06679916381836,
   "etf_scores": {
     "SMH": 75,
     "SOXX": 75,
     "IWMO.L": 60,
     "LQQ.PA": 60,
     "AVGS.L": 55,
-    "VWRA.L": 55,
+    "VWRA.L": 50,
     "CNDX.L": 50
   },
   "stock_scores": {
@@ -25,21 +25,27 @@
     "AMZN": 45
   },
   "upcoming_earnings": {},
-  "recommendation": "🟡 中性偏多（50/100）｜核心：已買滿，不動 $0｜衛星：[買點觸發] SMH/SOXX 分數75，今日週六休市新增 $0，先確認 SMH $440 限價是否已成交（12/30收$437.14、12/31收$431.04），未成交則1/4以$500限價$430重掛SMH（SOXX $500限價$132備選，擇一）｜進攻：暫不動 $0（等第2階：VIX 17.69需≥32差14.31｜QQQ回檔13.2%需≥25%差11.8pp，觸發部署$1,173.75）｜今日總建議部署 $0",
-  "portfolio_progress": 0.7704448,
+  "recommendation": "🟡 中性偏多｜核心：已買滿，不動 $0｜衛星：觀望，只挑分數>70 加 $500｜建議標的：SMH（分數 75）｜進攻：暫不動（等第 2 階：VIX 17.7（需 ≥32，差 14.3）｜QQQ 回檔 12.6%（需 ≥25%，差 12.4%））",
+  "portfolio_progress": 0.7704447999999999,
   "deployed_usd": 19261.12,
-  "market_value_usd": 17965.38,
-  "unrealized_pnl_usd": -1295.74,
-  "unrealized_return": -0.0673,
-  "progress_note": "已過228天，逾180天原時程，剩餘$5,738.88為機會彈藥（衛星$3,207、進攻$2,423.75）",
+  "market_value_usd": 17970.580008559704,
+  "unrealized_pnl_usd": -1290.5399914402951,
+  "unrealized_return": -0.06700233379161208,
+  "cost_usd": 19261.12,
+  "fee_usd": 0.0,
+  "cost_twd": null,
+  "unrealized_pnl_twd": null,
+  "unrealized_return_twd": null,
+  "avg_fx_cost": null,
+  "progress_note": "目前同步",
   "agg_ladder": {
     "done": false,
     "level": 2,
     "amount": 1173.75,
     "triggered": false,
-    "reason": "VIX 17.69（需 ≥32，差 14.31）｜QQQ 回檔 13.2%（需 ≥25%，差 11.8pp）"
+    "reason": "VIX 17.7（需 ≥32，差 14.3）｜QQQ 回檔 12.6%（需 ≥25%，差 12.4%）"
   },
-  "agg_benchmark_drawdown": 13.15,
-  "signal_change": "環境分數 50 → 50（+0），週六休市以12/31收盤為準，精簡版；SMH $440限價成交狀態仍未確認，確認前部署$0",
+  "agg_benchmark_drawdown": 12.635095608014627,
+  "signal_change": "環境分數：50 → 50（+0），與昨日類似",
   "data_fetch_failures": []
 }
